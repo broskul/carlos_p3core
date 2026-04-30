@@ -7,3 +7,4 @@
 - Mecanismo central: software personalizado construido con el cliente y con los asesores involucrados. Al participar en su construccion, el equipo lo reconoce como propio y el aprendizaje queda impreso en el ecosistema del negocio.
 - Slide de sinergia actual: representar un roadmap animado de crecimiento donde cada etapa se frena con "Aun no lo necesito" y se desbloquea con un ecosistema unico llamado NombreCliente360. Evitar textos largos en la UI; Carlos lo explica verbalmente.
 - Ventajas breves usadas en el roadmap: acceso a fondos, empresa seria, mas cierres, ventas pro, pipeline vivo, caja con rumbo, decisiones con datos y escalar sin caos.
+- Existe selector inicial de presentaciones. Version A mantiene el look Prof3sional Core 360. Version B es para evento Icono Advisory y aplica fondo diagonal celeste, panel gris inclinado y marca Icono Advisory sin duplicar la presentacion completa.

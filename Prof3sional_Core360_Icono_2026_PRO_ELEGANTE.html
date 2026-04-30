@@ -257,8 +257,58 @@
   .hint{position:absolute;right:1.35vw;bottom:2vh;z-index:60;color:rgba(20,21,26,.34);font-size:clamp(10px,.68vw,12px);user-select:none}
   .notes{position:absolute;left:50%;bottom:6.1vh;transform:translateX(-50%) translateY(14px);width:min(840px,82vw);padding:1em 1.2em;border-radius:16px;background:rgba(20,21,26,.88);color:#fff;z-index:90;box-shadow:0 18px 60px rgba(0,0,0,.22);font-size:clamp(13px,.9vw,16px);line-height:1.35;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}
   .notes.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* Presentation selector */
+  .deck-selector{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:5vh 5vw;background:linear-gradient(160deg,#f9fbfd,#fff 46%,#f2f5f8);transition:opacity .24s ease,transform .24s ease;isolation:isolate}
+  .deck-selector:before{content:"";position:absolute;inset:0;background:linear-gradient(174deg,#87b6df 0 28%,transparent 28.2%),linear-gradient(83deg,transparent 0 74%,rgba(224,224,230,.92) 74.2% 100%);z-index:-2}
+  .deck-selector:after{content:"";position:absolute;right:-4vw;top:9vh;width:32vw;height:92vh;background:#e2e1e7;clip-path:polygon(18% 5%,100% 0,100% 100%,42% 100%);opacity:.82;z-index:-1}
+  .deck-selector.hide{opacity:0;pointer-events:none;transform:scale(1.012)}
+  body.has-selector .deck{opacity:0;pointer-events:none;transform:scale(.985)}
+  .selector-shell{width:min(1120px,92vw);display:grid;grid-template-columns:.82fr 1.18fr;gap:4vw;align-items:end}
+  .selector-kicker{color:#0b80bf;font-size:clamp(12px,.78vw,14px);font-weight:780;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.1vh}
+  .selector-title{font-size:clamp(42px,4.6vw,76px);line-height:.96;letter-spacing:-.06em;font-weight:780;color:#11131a}
+  .selector-title span{color:#0b80bf}
+  .selector-copy{margin-top:2vh;color:#6d717d;font-size:clamp(17px,1.08vw,22px);line-height:1.28;letter-spacing:-.02em;max-width:540px}
+  .deck-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1vw}
+  .deck-choice{appearance:none;-webkit-appearance:none;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;position:relative;min-height:248px;padding:1.25rem;border-radius:8px;border:1px solid rgba(16,24,40,.11);background:rgba(255,255,255,.86);box-shadow:0 24px 70px rgba(16,24,40,.10);cursor:pointer;text-align:left;overflow:hidden;font:inherit;color:inherit;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+  .deck-choice:hover{transform:translateY(-4px);border-color:rgba(11,128,191,.36);box-shadow:0 30px 86px rgba(16,24,40,.14)}
+  .deck-choice b{position:relative;z-index:2;display:block;font-size:clamp(22px,1.55vw,31px);letter-spacing:-.04em;line-height:1;color:#11131a}
+  .deck-choice span{position:relative;z-index:2;display:block;margin-top:.55rem;color:#727684;font-size:clamp(13px,.86vw,16px);font-weight:650;letter-spacing:-.01em}
+  .deck-preview{position:absolute;left:1.25rem;right:1.25rem;bottom:1.25rem;height:112px;border-radius:8px;border:1px solid rgba(16,24,40,.08);background:#fff;overflow:hidden}
+  .deck-preview.core{background:radial-gradient(circle at 78% 20%,rgba(197,31,98,.12),transparent 35%),radial-gradient(circle at 18% 82%,rgba(233,75,37,.13),transparent 34%),#fff}
+  .deck-preview.core:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(20,21,26,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(20,21,26,.04) 1px,transparent 1px);background-size:18px 18px}
+  .deck-preview.event{background:linear-gradient(174deg,#87b6df 0 30%,transparent 30.3%),linear-gradient(83deg,transparent 0 72%,#e2e1e7 72.2% 100%),#fff}
+  .preview-wordmark{position:absolute;left:16px;bottom:14px;font-size:20px;letter-spacing:-.06em;font-weight:760}
+  .preview-wordmark .thin{font-weight:280;color:#676b73}.preview-wordmark .core{color:#e94b25}.preview-wordmark .num{color:#c51f62}
+  .preview-icono{position:absolute;right:18px;top:28px;width:78px;text-align:center}
+  .icono-mark{position:relative;width:58px;height:44px;margin:0 auto 8px}
+  .icono-mark:before{content:"";position:absolute;inset:1px 0 0 3px;background:#bfc0ca;clip-path:polygon(35% 0,100% 62%,0 100%);border-radius:7px;transform:rotate(-8deg)}
+  .icono-mark:after{content:"";position:absolute;left:13px;top:16px;width:34px;height:25px;background:#0b80bf;clip-path:polygon(0 22%,100% 0,86% 100%);border-radius:5px}
+  .icono-card{position:absolute;right:10px;top:7px;width:22px;height:34px;background:#fff;border-radius:5px;transform:rotate(-14deg);box-shadow:0 3px 10px rgba(0,0,0,.08)}
+  .icono-text{font-size:15px;letter-spacing:.08em;color:#15161a;line-height:1}
+  .icono-text i{display:inline-block;width:.82em;height:.82em;border-radius:50%;background:#0b80bf;vertical-align:-.06em;margin:0 .08em}
+  .icono-advisory{margin-top:4px;border-top:1px solid #747684;padding-top:4px;font-size:8px;letter-spacing:.44em;color:#747684;font-weight:800}
+
+  /* Version B: Icono Advisory event */
+  body.deck-event{--orange:#0b80bf;--coral:#4da4d5;--pink:#0b80bf;--magenta:#246997;--purple:#747684;--soft:#f5f9fc;--glow:0 35px 100px rgba(11,128,191,.16)}
+  body.deck-event .deck{box-shadow:0 20px 88px rgba(11,31,56,.16)}
+  body.deck-event .slide{background:#fff}
+  body.deck-event .slide:before{inset:0;z-index:-3;mask-image:none;background:linear-gradient(174deg,#87b6df 0 25%,transparent 25.2%);opacity:1}
+  body.deck-event .slide:after{left:auto;right:-3.5vw;top:-1vh;bottom:-2vh;width:29vw;height:auto;z-index:-2;background:#e2e1e7;clip-path:polygon(17% 10%,100% 0,100% 100%,37% 100%);opacity:.93}
+  body.deck-event .brand-mini .c,body.deck-event .brand-mini .n{color:#0b80bf}
+  body.deck-event .dot.active{background:#0b80bf}
+  .event-logo{display:none;position:absolute;right:6.4vw;top:7.4vh;z-index:42;width:min(9.5vw,158px);pointer-events:none;text-align:center}
+  body.deck-event .event-logo{display:block}
+  .event-logo .icono-mark{width:min(7.8vw,126px);height:min(5.8vw,94px);margin-bottom:1.1vh}
+  .event-logo .icono-text{font-size:clamp(20px,2.1vw,38px);letter-spacing:.11em}
+  .event-logo .icono-advisory{font-size:clamp(8px,.82vw,14px);letter-spacing:.56em;padding-top:.55vh}
+
   svg{overflow:visible}
   @media (max-width:900px){
+    .selector-shell{grid-template-columns:1fr;align-items:start}
+    .deck-options{grid-template-columns:1fr}
+    .deck-choice{min-height:190px}
+    .event-logo{display:none!important}
     .slide{padding:5vh 6vw}
     .s2,.s3,.s5,.s6{grid-template-columns:1fr;gap:2.5vh}
     .photo-stage,.tablet-lab,.roadmap-wrap,.contact-visual{display:none}
@@ -269,9 +319,43 @@
   }
 </style>
 </head>
-<body>
+<body class="has-selector deck-core">
 <div class="stage">
+  <section class="deck-selector" id="deckSelector" aria-label="Seleccionar presentación">
+    <div class="selector-shell">
+      <div>
+        <div class="selector-kicker">Presentaciones</div>
+        <h1 class="selector-title">Elige la<br><span>versión</span></h1>
+        <p class="selector-copy">Dos miradas listas para presentar: la base Prof3sional Core 360 y una versión B preparada para Icono Advisory.</p>
+      </div>
+      <div class="deck-options">
+        <button class="deck-choice" type="button" data-deck-choice="core">
+          <b>Core 360</b>
+          <span>Versión A</span>
+          <div class="deck-preview core">
+            <div class="preview-wordmark"><span class="thin">Prof3sional</span> <span class="core">Core</span> <span class="num">360</span></div>
+          </div>
+        </button>
+        <button class="deck-choice" type="button" data-deck-choice="event">
+          <b>Icono Advisory</b>
+          <span>Versión B · Evento</span>
+          <div class="deck-preview event">
+            <div class="preview-icono">
+              <div class="icono-mark"><span class="icono-card"></span></div>
+              <div class="icono-text">IC<i></i>NO</div>
+              <div class="icono-advisory">ADVISORY</div>
+            </div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
   <main class="deck" id="deck" aria-label="Presentación Prof3sional Core 360">
+    <div class="event-logo" aria-hidden="true">
+      <div class="icono-mark"><span class="icono-card"></span></div>
+      <div class="icono-text">IC<i></i>NO</div>
+      <div class="icono-advisory">ADVISORY</div>
+    </div>
 
     <section class="slide cover active" data-notes="Abrir con calma: Prof3sional Core 360 toma la asesoría, los procesos y el software personalizado, y los convierte en un sistema vivo para que el negocio avance.">
       <div class="ambient-wave"></div>
@@ -528,13 +612,46 @@
 <script>
 (() => {
   const slides = [...document.querySelectorAll('.slide')];
+  const deck = document.getElementById('deck');
+  const selector = document.getElementById('deckSelector');
   const progress = document.getElementById('progress');
   const notes = document.getElementById('notes');
+  const deckChoices = [...document.querySelectorAll('[data-deck-choice]')];
   const dots = slides.map((_,i)=>{ const d=document.createElement('div'); d.className='dot'; d.addEventListener('click',()=>go(i)); progress.appendChild(d); return d; });
   let index = 0;
   const params = new URLSearchParams(location.search);
   const requested = parseInt(params.get('s') || location.hash.replace('#',''), 10);
   if (!Number.isNaN(requested) && requested >= 1 && requested <= slides.length) index = requested - 1;
+  function normalizeDeck(value){
+    const key = (value || '').toLowerCase();
+    if(['b','event','evento','icono'].includes(key)) return 'event';
+    if(['a','core','base','prof3sional'].includes(key)) return 'core';
+    return '';
+  }
+  function showSelector(){
+    document.body.classList.add('has-selector');
+    selector.classList.remove('hide');
+  }
+  function applyPresentation(value, updateUrl = false){
+    const selected = normalizeDeck(value) || 'core';
+    const isEvent = selected === 'event';
+    document.body.classList.toggle('deck-event', isEvent);
+    document.body.classList.toggle('deck-core', !isEvent);
+    document.body.classList.remove('has-selector');
+    selector.classList.add('hide');
+    deck.dataset.variant = selected;
+    deck.setAttribute('aria-label', isEvent ? 'Presentación Prof3sional Core 360 para Icono Advisory' : 'Presentación Prof3sional Core 360');
+    if(updateUrl){
+      const url = new URL(location.href);
+      url.searchParams.set('deck', isEvent ? 'b' : 'a');
+      history.replaceState(null, '', `${url.pathname}?${url.searchParams.toString()}${url.hash}`);
+    }
+  }
+  deckChoices.forEach(choice => choice.addEventListener('click', () => applyPresentation(choice.dataset.deckChoice, true)));
+  const pathDeck = location.pathname.split('/').filter(Boolean).pop();
+  const initialDeck = normalizeDeck(params.get('deck') || params.get('v') || pathDeck);
+  if(initialDeck) applyPresentation(initialDeck);
+  else showSelector();
   function go(i){
     index = Math.max(0, Math.min(slides.length-1, i));
     slides.forEach((s,j)=>s.classList.toggle('active', j===index));
@@ -545,9 +662,11 @@
   function next(){go(index+1)}
   function prev(){go(index-1)}
   window.addEventListener('keydown', e=>{
+    if(document.body.classList.contains('has-selector')) return;
     if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();next();}
     if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();prev();}
     if(e.key.toLowerCase()==='f'){ const el=document.fullscreenElement; if(el) document.exitFullscreen(); else document.getElementById('deck').requestFullscreen?.(); }
+    if(e.key.toLowerCase()==='m'){ showSelector(); }
     if(e.key.toLowerCase()==='n'){ notes.classList.toggle('show'); notes.textContent = slides[index].dataset.notes || ''; }
   });
   go(index);
