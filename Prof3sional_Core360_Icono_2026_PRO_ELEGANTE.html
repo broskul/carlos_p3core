@@ -199,33 +199,40 @@
   /* Slide 5 */
   .s5{display:grid;grid-template-columns:.64fr 1.36fr;align-items:center;gap:3.6vw;padding-top:8.1vh}
   .s5 h1{font-size:clamp(43px,4.65vw,82px);line-height:1.02;max-width:650px;padding-bottom:.08em;overflow:visible}
+  .s5 h1 .gradient-text{font-size:.72em;letter-spacing:-.045em}
   .s5 .lead{margin-top:2.25vh;max-width:610px;font-size:clamp(17px,1.18vw,23px)}
   .roadmap-claim{margin-top:3.2vh;display:grid;gap:.95vh;max-width:560px}
   .claim-card{position:relative;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.72em;min-height:58px;padding:.82em .95em;border-radius:18px;background:rgba(255,255,255,.86);border:1px solid rgba(20,21,26,.08);box-shadow:0 15px 40px rgba(20,21,26,.055);font-size:clamp(13px,.9vw,17px);font-weight:730;letter-spacing:-.02em;color:rgba(20,21,26,.72)}
   .claim-card i{display:grid;place-items:center;width:2em;height:2em;border-radius:999px;background:linear-gradient(135deg,var(--orange),var(--pink));box-shadow:0 12px 28px rgba(197,31,98,.16);color:white;font-style:normal;font-size:.76em;font-weight:830}
   .claim-card b{color:var(--ink);font-weight:830}
-  .roadmap-wrap{position:relative;min-height:68vh;display:grid;place-items:center;overflow:visible}
-  .roadmap-board{position:relative;width:min(62vw,106vh);height:min(68vh,50vw);border-radius:36px;background:linear-gradient(180deg,rgba(255,255,255,.93),rgba(255,246,242,.62));border:1px solid rgba(20,21,26,.075);box-shadow:0 28px 84px rgba(20,21,26,.075);overflow:hidden;isolation:isolate}
+  .roadmap-wrap{position:relative;min-height:64vh;display:grid;place-items:center;overflow:visible}
+  .roadmap-board{position:relative;width:min(100%,56vw,96vh);height:min(64vh,46vw);border-radius:36px;background:linear-gradient(180deg,rgba(255,255,255,.93),rgba(255,246,242,.62));border:1px solid rgba(20,21,26,.075);box-shadow:0 28px 84px rgba(20,21,26,.075);overflow:hidden;isolation:isolate}
   .roadmap-board:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(20,21,26,.027) 1px,transparent 1px),linear-gradient(90deg,rgba(20,21,26,.027) 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(circle at 55% 50%,black,transparent 86%)}
   .roadmap-board:after{content:"";position:absolute;inset:-20% -10%;background:radial-gradient(circle at 16% 24%,rgba(233,75,37,.12),transparent 27%),radial-gradient(circle at 82% 74%,rgba(197,31,98,.11),transparent 32%);z-index:-1}
   .road-svg{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
   .road-svg path{fill:none;stroke:url(#roadGrad);stroke-width:9;stroke-linecap:round;stroke-dasharray:18 14;opacity:.42;animation:dash 8s linear infinite}
   .road-spark{position:absolute;z-index:4;width:16px;height:16px;border-radius:999px;background:linear-gradient(135deg,var(--orange),var(--pink));box-shadow:0 0 0 10px rgba(197,31,98,.08),0 0 26px rgba(197,31,98,.38);offset-path:path("M 72 105 C 210 48, 330 42, 458 90 S 772 118, 846 222 C 930 344, 718 384, 572 338 S 240 282, 146 412 C 65 526, 244 564, 398 520 S 718 456, 844 548");offset-rotate:0deg;animation:roadSpark 13s linear infinite}
   @keyframes roadSpark{to{offset-distance:100%}}
-  .road-card{position:absolute;z-index:3;width:min(13.2vw,188px);min-height:86px;padding:.86em .9em;border-radius:19px;background:rgba(255,255,255,.92);border:1px solid rgba(20,21,26,.085);box-shadow:0 18px 46px rgba(20,21,26,.075);backdrop-filter:blur(10px);animation:roadPulse 13s ease-in-out infinite;animation-delay:var(--delay)}
+  .road-card{position:absolute;z-index:3;width:min(12.2vw,172px);min-height:82px;padding:.78em .82em;border-radius:19px;background:rgba(255,255,255,.92);border:1px solid rgba(20,21,26,.085);box-shadow:0 18px 46px rgba(20,21,26,.075);backdrop-filter:blur(10px);animation:roadPulse 13s ease-in-out infinite;animation-delay:var(--delay)}
   .road-card .idx{display:inline-grid;place-items:center;width:1.8em;height:1.8em;border-radius:999px;background:rgba(197,31,98,.08);color:var(--pink);font-size:clamp(10px,.68vw,12px);font-weight:850;margin-bottom:.38em}
   .road-card b{display:block;font-size:clamp(12px,.86vw,16px);line-height:1.03;letter-spacing:-.025em;color:var(--ink)}
-  .road-card .stall{display:inline-flex;margin-top:.58em;align-items:center;height:1.9em;padding:0 .62em;border-radius:999px;background:rgba(20,21,26,.055);color:rgba(20,21,26,.52);font-size:clamp(9px,.62vw,11px);font-weight:800;letter-spacing:-.012em;white-space:nowrap}
+  .road-card .stall{position:relative;display:inline-grid;grid-template-columns:auto 1fr;margin-top:.58em;align-items:center;min-width:10.8em;height:1.9em;padding:0 .62em;border-radius:999px;background:rgba(20,21,26,.055);color:rgba(20,21,26,.52);font-size:clamp(9px,.62vw,11px);font-weight:800;letter-spacing:-.012em;white-space:nowrap;overflow:hidden;animation:stallPill 13s ease-in-out infinite;animation-delay:var(--delay)}
   .road-card .stall:before{content:"";display:block;width:.42em;height:.42em;border-radius:999px;margin-right:.42em;background:rgba(197,31,98,.42);box-shadow:0 0 0 4px rgba(197,31,98,.065)}
-  .r1{left:2.8%;top:8%}.r2{left:24%;top:4%}.r3{left:46%;top:8%}.r4{right:2.8%;top:24%}
-  .r5{right:18%;top:45%}.r6{left:37%;top:43%}.r7{left:9%;top:54%}.r8{left:38%;bottom:7%}
-  .road-final{position:absolute;right:4%;bottom:6%;z-index:5;width:min(18.2vw,260px);min-height:132px;padding:1.05em 1.1em;border-radius:24px;background:rgba(255,255,255,.94);border:1px solid rgba(197,31,98,.14);box-shadow:0 24px 72px rgba(197,31,98,.12);backdrop-filter:blur(12px)}
+  .road-card .stall em{grid-column:2;grid-row:1;font-style:normal;min-width:0;animation-duration:13s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:var(--delay)}
+  .road-card .stall .block{animation-name:stallBlock}
+  .road-card .stall .win{color:var(--pink);opacity:0;transform:translateY(100%);animation-name:stallWin}
+  .r1{left:4%;top:8%}.r2{left:24%;top:4%}.r3{left:45%;top:8%}.r4{right:4%;top:24%}
+  .r5{right:18%;top:45%}.r6{left:38%;top:43%}.r7{left:10%;top:54%}.r8{left:39%;bottom:7%}
+  .road-final{position:absolute;right:5%;bottom:6%;z-index:5;width:min(16.5vw,230px);min-height:124px;padding:1em 1.05em;border-radius:24px;background:rgba(255,255,255,.94);border:1px solid rgba(197,31,98,.14);box-shadow:0 24px 72px rgba(197,31,98,.12);backdrop-filter:blur(12px)}
   .road-final:before{content:"";position:absolute;left:1.1em;right:1.1em;top:0;height:3px;border-radius:999px;background:linear-gradient(90deg,var(--orange),var(--pink),var(--purple))}
   .road-final b{display:block;font-size:clamp(20px,1.68vw,31px);line-height:.94;letter-spacing:-.055em;background:linear-gradient(100deg,var(--orange),var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
   .road-final span{display:block;margin-top:.75em;color:rgba(20,21,26,.66);font-size:clamp(11px,.75vw,14px);font-weight:750;line-height:1.14;letter-spacing:-.012em}
   .route-note{position:absolute;left:3.5%;bottom:3.2%;z-index:6;display:flex;align-items:center;gap:.62em;padding:.66em .86em;border-radius:999px;background:rgba(20,21,26,.87);color:white;box-shadow:0 17px 40px rgba(20,21,26,.16);font-size:clamp(11px,.76vw,14px);font-weight:760;letter-spacing:-.01em}
   .route-note i{display:block;width:.62em;height:.62em;border-radius:999px;background:linear-gradient(135deg,var(--orange),var(--pink));box-shadow:0 0 18px rgba(197,31,98,.58)}
   @keyframes roadPulse{0%,8%,100%{transform:translateY(0);box-shadow:0 18px 46px rgba(20,21,26,.075)}4%{transform:translateY(-5px);box-shadow:0 24px 60px rgba(197,31,98,.14)}}
+  @keyframes stallPill{0%,3%,18%,100%{background:rgba(20,21,26,.055)}5%,15%{background:rgba(197,31,98,.09)}}
+  @keyframes stallBlock{0%,3%,18%,100%{opacity:1;transform:translateY(0)}5%,15%{opacity:0;transform:translateY(-100%)}}
+  @keyframes stallWin{0%,3%,18%,100%{opacity:0;transform:translateY(100%)}5%,15%{opacity:1;transform:translateY(0)}}
 
   /* Slide 6 */
   .s6{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:5.7vw;padding-top:8.4vh}
@@ -473,14 +480,14 @@
             <path d="M72 105 C210 48, 330 42, 458 90 S772 118, 846 222 C930 344, 718 384, 572 338 S240 282, 146 412 C65 526, 244 564, 398 520 S718 456, 844 548" />
           </svg>
           <span class="road-spark" aria-hidden="true"></span>
-          <div class="road-card r1" style="--delay:0s"><span class="idx">01</span><b>Formalización</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r2" style="--delay:1.6s"><span class="idx">02</span><b>Web + imagen</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r3" style="--delay:3.2s"><span class="idx">03</span><b>Agenda, pagos + SEO</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r4" style="--delay:4.8s"><span class="idx">04</span><b>DTE automático</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r5" style="--delay:6.4s"><span class="idx">05</span><b>Estrategia comercial</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r6" style="--delay:8s"><span class="idx">06</span><b>Finanzas + inversión</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r7" style="--delay:9.6s"><span class="idx">07</span><b>Gestión + oportunidades</b><span class="stall">Aún no lo necesito</span></div>
-          <div class="road-card r8" style="--delay:11.2s"><span class="idx">08</span><b>Expansión controlada</b><span class="stall">Aún no lo necesito</span></div>
+          <div class="road-card r1" style="--delay:0s"><span class="idx">01</span><b>Formalización</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Acceso a fondos</em></span></div>
+          <div class="road-card r2" style="--delay:1.6s"><span class="idx">02</span><b>Web + imagen</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Empresa seria</em></span></div>
+          <div class="road-card r3" style="--delay:3.2s"><span class="idx">03</span><b>Agenda, pagos + SEO</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Más cierres</em></span></div>
+          <div class="road-card r4" style="--delay:4.8s"><span class="idx">04</span><b>DTE automático</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Ventas Pro</em></span></div>
+          <div class="road-card r5" style="--delay:6.4s"><span class="idx">05</span><b>Estrategia comercial</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Pipeline vivo</em></span></div>
+          <div class="road-card r6" style="--delay:8s"><span class="idx">06</span><b>Finanzas + inversión</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Caja con rumbo</em></span></div>
+          <div class="road-card r7" style="--delay:9.6s"><span class="idx">07</span><b>Gestión + oportunidades</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Decisiones con datos</em></span></div>
+          <div class="road-card r8" style="--delay:11.2s"><span class="idx">08</span><b>Expansión controlada</b><span class="stall"><em class="block">Aún no lo necesito</em><em class="win">Escalo sin caos</em></span></div>
           <div class="road-final">
             <b>NombreCliente360</b>
             <span>Un ecosistema para crecer con todos los asesores.</span>

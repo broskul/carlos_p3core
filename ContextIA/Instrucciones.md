@@ -6,3 +6,4 @@
 - Concepto clave: romper la inanicion operativa. Muchas asesorias dejan aprendizaje, claridad o nuevas formas de pensar, pero el cliente no siempre logra incorporarlas a su operacion diaria.
 - Mecanismo central: software personalizado construido con el cliente y con los asesores involucrados. Al participar en su construccion, el equipo lo reconoce como propio y el aprendizaje queda impreso en el ecosistema del negocio.
 - Slide de sinergia actual: representar un roadmap animado de crecimiento donde cada etapa se frena con "Aun no lo necesito" y se desbloquea con un ecosistema unico llamado NombreCliente360. Evitar textos largos en la UI; Carlos lo explica verbalmente.
+- Ventajas breves usadas en el roadmap: acceso a fondos, empresa seria, mas cierres, ventas pro, pipeline vivo, caja con rumbo, decisiones con datos y escalar sin caos.
